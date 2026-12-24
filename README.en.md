@@ -28,4 +28,4 @@ This repository contains PDF reports and presentations prepared as coursework. T
 
 I carried out circuit calculations, simulations, and reporting. For the STM32/PLECS applications, I documented signal generation and readback, RC filter behavior, MOSFET switching, and motor driving experiments.
 
-[Mert Uzun - Project Portfolio](https://github.com/mertuzun41/Projeler/blob/main/README.en.md) | [LinkedIn](https://www.linkedin.com/in/mert-uzun-b74459308)
+[Mert Uzun - Project Portfolio](https://github.com/mertuzun41/Projeler/blob/main/README.en.md) | [LinkedIn](https://www.linkedin.com/in/mertuzun41/)

@@ -28,5 +28,5 @@ Bu depo ders kapsamında hazırlanan PDF rapor ve sunumları içerir. Raporlarda
 
 Devre hesaplamalarını, simülasyon çalışmalarını ve raporlamayı gerçekleştirdim. STM32/PLECS uygulamalarında sinyal üretimi ve geri okuma, RC filtre davranışı, MOSFET anahtarlama ve motor sürme deneylerini raporladım.
 
-[Mert Uzun - Proje Portfolyosu](https://github.com/mertuzun41/Projeler) | [LinkedIn](https://www.linkedin.com/in/mert-uzun-b74459308)
+[Mert Uzun - Proje Portfolyosu](https://github.com/mertuzun41/Projeler) | [LinkedIn](https://www.linkedin.com/in/mertuzun41/)
 
